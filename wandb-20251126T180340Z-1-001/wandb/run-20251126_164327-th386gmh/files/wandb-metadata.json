@@ -1,0 +1,36 @@
+{
+  "os": "Linux-6.6.105+-x86_64-with-glibc2.35",
+  "python": "CPython 3.12.12",
+  "startedAt": "2025-11-26T16:43:27.726901Z",
+  "program": "Fine%20tuning%20using%20Unsloth.ipynb",
+  "codePath": "Fine%20tuning%20using%20Unsloth.ipynb",
+  "email": "sibtainshah621@gmail.com",
+  "root": "/content",
+  "host": "6913510c0dfa",
+  "executable": "/usr/bin/python3",
+  "colab": "https://colab.research.google.com/notebook#fileId=1rA-5jqsT-KLw3HdgxMBNViIN66bELLkh",
+  "cpu_count": 1,
+  "cpu_count_logical": 2,
+  "gpu": "Tesla T4",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "120942624768",
+      "used": "44714119168"
+    }
+  },
+  "memory": {
+    "total": "13605842944"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "Tesla T4",
+      "memoryTotal": "16106127360",
+      "cudaCores": 2560,
+      "architecture": "Turing",
+      "uuid": "GPU-2199bd10-e78e-9d71-b833-be0e3f1680f1"
+    }
+  ],
+  "cudaVersion": "12.4",
+  "writerId": "iu139zgjazedlz2b0f5izsf0w1qznn5u"
+}
